@@ -45,8 +45,8 @@ A feature-rich React app to create, customize, and export professional email sig
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd minimal-email-signature
+git clone https://github.com/fromjyce/YourNameHere
+cd YourNameHere
 
 # Install dependencies
 npm install
